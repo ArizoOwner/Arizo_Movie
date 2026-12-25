@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://arizo-owner.arizosupport.workers.dev/"><img src="assets/readme/hero-en.webp" width="100%" alt="Arizo Movie"></a>
+<a href="https://arizo-owner.arizosupport.workers.dev/"><img src="assets/readme/hero-en.svg" width="100%" alt="Arizo Movie"></a>
 
 <a href="https://github.com/ArizoOwner"><img src="assets/arizo-team.svg" height="76" alt="A project by Arizo Team"></a>
 
@@ -13,7 +13,7 @@
 
 **A serverless Telegram bot for movie and series channels.**
 
-<a href="https://arizo-owner.arizosupport.workers.dev/"><img src="assets/readme/button-en.webp" height="56" alt="Get Arizo Movie"></a>
+<a href="https://arizo-owner.arizosupport.workers.dev/"><img src="assets/readme/button-en.svg" height="56" alt="Get Arizo Movie"></a>
 
 </div>
 
@@ -158,7 +158,7 @@ More in [SECURITY.md](SECURITY.md) and [DISCLAIMER.md](DISCLAIMER.md).
 
 <div align="center">
 
-<a href="https://github.com/ArizoOwner"><img src="assets/readme/footer.webp" width="100%" alt="Arizo Team"></a>
+<a href="https://github.com/ArizoOwner"><img src="assets/readme/footer.svg" width="100%" alt="Arizo Team"></a>
 
 <sub>Made by Arizo Team.</sub>
 

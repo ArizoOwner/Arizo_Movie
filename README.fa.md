@@ -1,6 +1,6 @@
 <div align="center" dir="rtl">
 
-<a href="https://arizo-owner.arizosupport.workers.dev/"><img src="assets/readme/hero-fa.webp" width="100%" alt="آریزو مووی"></a>
+<a href="https://arizo-owner.arizosupport.workers.dev/"><img src="assets/readme/hero-fa.svg" width="100%" alt="آریزو مووی"></a>
 
 <a href="https://github.com/ArizoOwner"><img src="assets/arizo-team.svg" height="76" alt="پروژه‌ای از آریزو تیم"></a>
 
@@ -13,7 +13,7 @@
 
 **ربات تلگرام بدون سرور برای کانال‌های فیلم و سریال.**
 
-<a href="https://arizo-owner.arizosupport.workers.dev/"><img src="assets/readme/button-fa.webp" height="56" alt="دانلود یا باز کردن آریزو مووی"></a>
+<a href="https://arizo-owner.arizosupport.workers.dev/"><img src="assets/readme/button-fa.svg" height="56" alt="دانلود یا باز کردن آریزو مووی"></a>
 
 </div>
 
@@ -173,7 +173,7 @@ npx wrangler secret put SETUP_KEY   # هر متن تصادفی حداقل ۲۴ �
 
 <div align="center" dir="rtl">
 
-<a href="https://github.com/ArizoOwner"><img src="assets/readme/footer.webp" width="100%" alt="Arizo Team"></a>
+<a href="https://github.com/ArizoOwner"><img src="assets/readme/footer.svg" width="100%" alt="Arizo Team"></a>
 
 <sub>ساختهٔ آریزو تیم.</sub>
 
