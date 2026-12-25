@@ -165,9 +165,17 @@ npx wrangler secret put SETUP_KEY   # هر متن تصادفی حداقل ۲۴ �
 
 فایل `app3.py` یک ربات polling است که روی کامپیوتر خودتان یا Docker اجرا می‌شود. `BOT_TOKEN` و `TMDB_KEY` را به‌صورت متغیر محیطی بگذارید، بعد `pip install -r requirements.txt` و `python app3.py`. نسخهٔ اصلی و نگهداری‌شده همان Worker بالاست.
 
+## دادهٔ فیلم‌ها
+
+<a href="https://www.themoviedb.org/"><img src="https://img.shields.io/badge/TMDB-0d253f?style=for-the-badge&logo=themoviedatabase&logoColor=01b4e4" alt="TMDB"></a>
+
+این محصول از TMDB و APIهای آن استفاده می‌کند، ولی TMDB آن را تأیید یا حمایت نکرده است. عنوان‌ها، پوسترها و امتیازها مال صاحبانشان هستند. API رایگان TMDB فقط برای استفادهٔ غیرتجاری است؛ استفادهٔ تجاری [قرارداد کتبی با TMDB](https://www.themoviedb.org/api-terms-of-use) می‌خواهد.
+
+<p dir="ltr"><sub>This product uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.</sub></p>
+
 ## مجوز
 
-&rlm;[MIT](LICENSE) © ArizoOwner
+&rlm;[MIT](LICENSE) © ۲۰۲۶ آریزو تیم
 
 </div>
 

@@ -10,7 +10,7 @@
 
 ### 3. The Movie Database (TMDB) Attribution
 - Metadata, titles, overviews, ratings, and poster image URLs are fetched through the public [TheMovieDB (TMDB)](https://www.themoviedb.org/) API.
-- This product uses the TMDB API but is not endorsed, certified, or officially affiliated with TMDB.
+- This product uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB.
 - All trademarks, logos, movie posters, and intellectual property remain the property of their respective owners.
 
 ### 4. Telegram Platform Compliance

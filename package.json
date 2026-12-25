@@ -20,7 +20,7 @@
     "d1",
     "telegram"
   ],
-  "author": "ArizoOwner",
+  "author": "Arizo Team",
   "license": "MIT",
   "devDependencies": {
     "wrangler": "^4.0.0"

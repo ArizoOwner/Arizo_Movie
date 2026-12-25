@@ -152,9 +152,15 @@ More in [SECURITY.md](SECURITY.md) and [DISCLAIMER.md](DISCLAIMER.md).
 
 `app3.py` is a polling bot for running on your own machine or in Docker. Set `BOT_TOKEN` and `TMDB_KEY` as environment variables, then `pip install -r requirements.txt` and `python app3.py`. The Worker above is the main, maintained version.
 
+## Movie data
+
+<a href="https://www.themoviedb.org/"><img src="https://img.shields.io/badge/TMDB-0d253f?style=for-the-badge&logo=themoviedatabase&logoColor=01b4e4" alt="TMDB"></a>
+
+This product uses TMDB and the TMDB APIs but is not endorsed, certified, or otherwise approved by TMDB. Titles, posters and ratings belong to their owners. The TMDB API is free for non-commercial use only; commercial use needs a [written agreement with TMDB](https://www.themoviedb.org/api-terms-of-use).
+
 ## License
 
-[MIT](LICENSE) © ArizoOwner
+[MIT](LICENSE) © 2026 Arizo Team
 
 <div align="center">
 
