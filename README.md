@@ -2,6 +2,8 @@
 
 <img src="assets/hero.en.svg" alt="Arizo Movie — serverless Telegram movie bot" width="100%">
 
+<a href="https://github.com/ArizoOwner"><img src="assets/arizo-team.svg" height="76" alt="A project by Arizo Team"></a>
+
 <br>
 
 [![Deploy](https://img.shields.io/github/actions/workflow/status/ArizoOwner/Arizo_Movie/deploy.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=deploy&color=ef4444)](https://github.com/ArizoOwner/Arizo_Movie/actions)
