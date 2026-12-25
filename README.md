@@ -1,36 +1,23 @@
 <div align="center">
 
-<img src="assets/hero.en.svg" alt="Arizo Movie — serverless Telegram movie bot" width="100%">
+<a href="https://arizo-owner.arizosupport.workers.dev/"><img src="assets/readme/hero-en.webp" width="100%" alt="Arizo Movie"></a>
 
 <a href="https://github.com/ArizoOwner"><img src="assets/arizo-team.svg" height="76" alt="A project by Arizo Team"></a>
 
-<br>
+[![Latest release](https://img.shields.io/github/v/release/ArizoOwner/Arizo_Movie?style=for-the-badge&labelColor=0b1222&color=fb7185&label=release)](https://github.com/ArizoOwner/Arizo_Movie/releases/latest)
+![platform: Telegram](https://img.shields.io/badge/platform-Telegram-fb7185?style=for-the-badge&labelColor=0b1222&logo=telegram&logoColor=white)
+![runs on: Cloudflare Workers](https://img.shields.io/badge/runs%20on-Cloudflare%20Workers-fb7185?style=for-the-badge&labelColor=0b1222&logo=cloudflare&logoColor=white)
+[![license: MIT](https://img.shields.io/badge/license-MIT-fb7185?style=for-the-badge&labelColor=0b1222)](LICENSE)
 
-[![Deploy](https://img.shields.io/github/actions/workflow/status/ArizoOwner/Arizo_Movie/deploy.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=deploy&color=ef4444)](https://github.com/ArizoOwner/Arizo_Movie/actions)
-[![Release](https://img.shields.io/github/v/release/ArizoOwner/Arizo_Movie?style=for-the-badge&logo=github&color=f59e0b)](https://github.com/ArizoOwner/Arizo_Movie/releases/latest)
-[![License](https://img.shields.io/badge/license-MIT-22c55e?style=for-the-badge)](LICENSE)
-[![Cloudflare Workers](https://img.shields.io/badge/Cloudflare-Workers-f6821f?style=for-the-badge&logo=cloudflare&logoColor=white)](https://workers.cloudflare.com/)
-[![Telegram](https://img.shields.io/badge/Telegram-Bot_API-2aabee?style=for-the-badge&logo=telegram&logoColor=white)](https://core.telegram.org/bots/api)
+**English** · [فارسی](README.fa.md)
 
-[**English**](README.md) &nbsp;·&nbsp; [**فارسی**](README.fa.md)
+**A serverless Telegram bot for movie and series channels.**
 
-<br>
-
-<a href="https://arizo-owner.arizosupport.workers.dev/">
-  <img src="assets/button.en.svg" alt="Open the Setup Wizard" width="340">
-</a>
-
-<sub>https://arizo-owner.arizosupport.workers.dev/</sub>
-
-<br>
-
-**Try a live example bot:** [**@MSRMovieBot**](https://t.me/MSRMovieBot) &nbsp;·&nbsp; a sample bot run by the maintainer, so you can see how a movie bot like this feels before you install your own.
+<a href="https://arizo-owner.arizosupport.workers.dev/"><img src="assets/readme/button-en.webp" height="56" alt="Get Arizo Movie"></a>
 
 </div>
 
-<img src="assets/divider.svg" alt="" width="100%">
-
-## What is it?
+## About
 
 **Arizo Movie** is a Telegram bot for movie and series channels. You type a title, it pulls the details from [TMDB](https://www.themoviedb.org/), builds the post with Persian genre hashtags, lets you flip through posters with coloured buttons, and publishes the finished post to your channel.
 
@@ -43,26 +30,24 @@ It runs on **Cloudflare Workers** with a **D1** database, so there is no server 
 Open **[@MSRMovieBot](https://t.me/MSRMovieBot)** in Telegram, press **Start** and type a movie or series name. It is a sample bot run by the maintainer; it is not necessarily running the latest release of this project.
 
 > [!NOTE]
-> The sample is a convenience, not a service. It may be restarted, changed or switched off at any time, and the channel features need a channel of your own. To get your own bot with your own channel and your own data, follow *Install in 3 steps* below.
+> The sample is a convenience, not a service. It may be restarted, changed or switched off at any time, and the channel features need a channel of your own. To get your own bot with your own channel and your own data, follow *Get started* below.
 
 ## Features
 
-| | |
-|---|---|
-| 🎬 **TMDB search** | Persian or English titles, movie or series, year and rating |
-| 🏷 **Persian hashtags** | TMDB genres become `#اکشن`, `#علمی_تخیلی`, … |
-| 📺 **Seasons** | Multi-season shows list every season with its year |
-| 🖼 **Poster gallery** | Flip through posters, pick one, see the final caption first |
-| 🔗 **File linking** | Forward a message from your channel or paste its link |
-| 🎨 **Coloured buttons** | Blue, green and red inline buttons (Bot API 9.4+) |
-| 🧙 **Setup wizard** | Checks your tokens, creates the database, registers the webhook |
-| 🔄 **Webhook self-heal** | A cron re-registers the webhook if Telegram loses it |
-| ⬆️ **Updates from Telegram** | The owner presses a button, confirms, and the bot replaces its own file with the latest release (with rollback) |
-| 🛑 **Stop and remove** | The owner can switch the bot off and delete its data (and, with the token, its Worker and database) from Telegram |
+| Feature | What it does |
+|:---|:---|
+| **TMDB search** | Persian or English titles, movie or series, year and rating |
+| **Persian hashtags** | TMDB genres become `#اکشن`, `#علمی_تخیلی`, … |
+| **Seasons** | Multi-season shows list every season with its year |
+| **Poster gallery** | Flip through posters, pick one, see the final caption first |
+| **File linking** | Forward a message from your channel or paste its link |
+| **Coloured buttons** | Blue, green and red inline buttons (Bot API 9.4+) |
+| **Setup wizard** | Checks your tokens, creates the database, registers the webhook |
+| **Webhook self-heal** | A cron re-registers the webhook if Telegram loses it |
+| **Updates from Telegram** | The owner presses a button, confirms, and the bot replaces its own file with the latest release (with rollback) |
+| **Stop and remove** | The owner can switch the bot off and delete its data (and, with the token, its Worker and database) from Telegram |
 
-<img src="assets/divider.svg" alt="" width="100%">
-
-## Install in 3 steps
+## Get started
 
 > [!TIP]
 > No terminal, no `wrangler`, no GitHub account needed.
@@ -126,7 +111,16 @@ Then open `/setup` on your Worker and sign in with that key.
 
 </details>
 
-<img src="assets/divider.svg" alt="" width="100%">
+## Commands
+
+| Command | What it does |
+|---|---|
+| `/start` | Main menu and channel status |
+| `/setchannel` | Choose or change the destination channel (`@public` or a private post link) |
+| `/help` | Short guide |
+| `/cancel` | Cancel the current action |
+| `/update` | Owner only: check for a newer release |
+| `/uninstall` | Owner only: stop the bot and remove its data |
 
 ## Stopping and removing everything
 
@@ -143,18 +137,7 @@ As the owner, press **🛑 Stop and remove the bot** in the menu (or send `/unin
 - **Some things only you can do**, and the bot tells you: send `/deletebot` to [@BotFather](https://t.me/BotFather), delete the TMDB key in your TMDB account, revoke the Cloudflare token in the Cloudflare dashboard, and remove the bot from your channel's admins.
 - Removing the Worker by hand works too: delete the Worker, then its D1 database, then run `/deletebot`. Delete the Worker **first**, otherwise its 30-minute cron registers the webhook again.
 
-## Commands
-
-| Command | What it does |
-|---|---|
-| `/start` | Main menu and channel status |
-| `/setchannel` | Choose or change the destination channel (`@public` or a private post link) |
-| `/help` | Short guide |
-| `/cancel` | Cancel the current action |
-| `/update` | Owner only: check for a newer release |
-| `/uninstall` | Owner only: stop the bot and remove its data |
-
-## Security, honestly
+## Security
 
 - **Nothing is hard-coded.** Bot and TMDB keys live in *your* D1 database, entered through the wizard.
 - **They are stored as plain text** in that database. Anyone with access to your Cloudflare account can read them. See [PRIVACY.md](PRIVACY.md).
@@ -173,6 +156,10 @@ More in [SECURITY.md](SECURITY.md) and [DISCLAIMER.md](DISCLAIMER.md).
 
 [MIT](LICENSE) © ArizoOwner
 
-<img src="assets/divider.svg" alt="" width="100%">
+<div align="center">
 
-<div align="center"><sub>Made with 🎬 · <a href="README.fa.md">فارسی</a></sub></div>
+<a href="https://github.com/ArizoOwner"><img src="assets/readme/footer.webp" width="100%" alt="Arizo Team"></a>
+
+<sub>Made by Arizo Team.</sub>
+
+</div>
