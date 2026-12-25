@@ -175,7 +175,7 @@ npx wrangler secret put SETUP_KEY   # هر متن تصادفی حداقل ۲۴ �
 
 ## مجوز
 
-&rlm;[MIT](LICENSE) © ۲۰۲۶ آریزو تیم
+این پروژه با مجوز [MIT](LICENSE) منتشر شده است. حق نشر ۲۰۲۶، آریزو تیم.
 
 </div>
 
